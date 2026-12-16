@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0A0B0D" />
+    <meta name="description" content="Seu treinador pessoal: treinos, cargas, corrida e evolução. Funciona offline." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Fitness" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>Personal Fitness</title>
+    <script>
+      // Aplica o tema antes de desenhar a tela, para não piscar.
+      try {
+        var t = localStorage.getItem('pf-theme') || 'dark';
+        var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) { document.documentElement.classList.add('dark'); }
+    </script>
+    <script type="module" crossorigin src="./assets/index-BdwgdLQ4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CJHW9miB.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+    <noscript>Ative o JavaScript para usar o Personal Fitness.</noscript>
+  </body>
+</html>
